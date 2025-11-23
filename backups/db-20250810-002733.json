@@ -1,0 +1,29 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Learn TanStack basics",
+      "description": "Read docs and build a demo CLI/web app",
+      "done": false,
+      "created_at": "2025-08-09T00:00:00+05:30"
+    },
+    {
+      "id": 2,
+      "title": "Write shell JSON DB",
+      "description": "Create todo.sh and utils for JSON edits using jq",
+      "done": false,
+      "created_at": "2025-08-09T01:00:00+05:30"
+    }
+  ],
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Welcome to the Shell DB",
+      "content": "This is a demo blog entry stored in db.json",
+      "created_at": "2025-08-09T02:00:00+05:30"
+    }
+  ],
+  "meta": {
+    "version": "0.1.0"
+  }
+}
